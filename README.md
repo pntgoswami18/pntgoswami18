@@ -109,6 +109,7 @@ _**I love connecting with different people**, so if you want to say **hi, I'll b
 ### 🔗 Connect with me
 
 - 🌐 My personal website and blog: [curiositas.in](https://curiositas.in/)
+- 🏠 My 3D room portfolio, built from my GitHub data: [gh-room.vercel.app](https://gh-room.vercel.app/)
 - 💼 Connect with me on [LinkedIn](https://www.linkedin.com/in/punit-goswami-17b44674/)
 - 🎵 Check out my music on [SoundCloud](https://soundcloud.com/punitgoswami)
 - 📝 Read my articles on [Medium](https://medium.com/@pntgoswami18)
